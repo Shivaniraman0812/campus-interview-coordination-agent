@@ -1,32 +1,34 @@
 
+import unittest
 from briefing import generate_briefing, format_briefing
 
-candidate = {
-    "name": "Shivani Raman",
-    "role": "AI Engineer",
-    "experience": "Final-year B.E. CSE student",
-    "skills": [
-        "Python",
-        "Machine Learning",
-        "Generative AI",
-        "RAG"
-    ],
-    "projects": [
-        {
-            "name": "AI Resume Analyzer",
-            "description": "An application that evaluates resumes against job descriptions.",
-            "technologies": ["Python", "LLM API", "Streamlit"],
-            "contribution": "Developed resume analysis and skill matching."
-        },
-        {
-            "name": "Document Question Answering",
-            "description": "A system that answers questions from uploaded documents.",
-            "technologies": ["Python", "RAG", "Vector Database"],
-            "contribution": "Implemented document retrieval and answer generation."
+
+class TestCandidateBriefing(unittest.TestCase):
+
+    def setUp(self):
+        self.candidate = {
+            "name": "Test Candidate",
+            "skills": ["Python", "Machine Learning", "Generative AI"],
+            "projects": [
+                {
+                    "name": "AI Resume Analyzer",
+                    "description": "An application that evaluates resumes against job descriptions.",
+                    "technologies": ["Python", "LLM API", "Streamlit"],
+                    "contribution": "Developed resume analysis and skill matching."
+                }
+            ]
         }
-    ]
-}
 
-briefing = generate_briefing(candidate)
+    def test_briefing_generation(self):
+        result = generate_briefing(self.candidate)
+        self.assertIsNotNone(result)
 
-print(format_briefing(briefing))
+    def test_briefing_formatting(self):
+        result = generate_briefing(self.candidate)
+        formatted = format_briefing(result)
+        self.assertIsInstance(formatted, str)
+        self.assertTrue(len(formatted) > 0)
+
+
+if __name__ == "__main__":
+    unittest.main()
