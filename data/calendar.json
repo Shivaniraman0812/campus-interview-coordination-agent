@@ -1,0 +1,32 @@
+{
+  "timezone": "Asia/Kolkata",
+  "interviewers": [
+    {
+      "id": "INT001",
+      "name": "Rahul Sharma",
+      "busy_slots": [
+        {
+          "start": "2026-12-05T10:00:00+05:30",
+          "end": "2026-12-05T11:00:00+05:30",
+          "title": "Technical Interview"
+        },
+        {
+          "start": "2026-12-05T13:00:00+05:30",
+          "end": "2026-12-05T14:00:00+05:30",
+          "title": "Team Meeting"
+        }
+      ]
+    },
+    {
+      "id": "INT002",
+      "name": "Priya Kumar",
+      "busy_slots": [
+        {
+          "start": "2026-12-05T09:00:00+05:30",
+          "end": "2026-12-05T10:30:00+05:30",
+          "title": "Project Review"
+        }
+      ]
+    }
+  ]
+}
