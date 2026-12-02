@@ -131,8 +131,8 @@ Some improvements I would like to work on include:
 - Extracting candidate information directly from uploaded resumes.
 - Improving interviewer allocation and scheduling.
 
+## Author
 
-#Author
 Shivani Raman G
 
 GitHub: https://github.com/Shivaniraman0812
